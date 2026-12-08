@@ -48,13 +48,7 @@ customer_behavior_dashboard.pbix – Interactive Power BI dashboard file.
 
 🛠️ How to Use This Project
 
-1. Clone the Repository
-
-git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-cd customer-trends-data-analysis-SQL-Python-PowerBI
-
-
-2. Data Preparation & EDA (Python)
+1. Data Preparation & EDA (Python)
 
 Open the Customer_Shopping_Behavior_Analysis.ipynb notebook. This file covers:
 
@@ -66,7 +60,7 @@ Data cleaning and transformation
 
 Connecting to a SQL database
 
-3. Load Data & Run Queries (SQL)
+2. Load Data & Run Queries (SQL)
 
 Load the cleaned dataset from the Python notebook into MySQL, PostgreSQL, or MS SQL Server:
 
@@ -76,13 +70,13 @@ Run the Python code in the notebook to load the cleaned data into your SQL datab
 
 Open customer_behavior_sql_queries.sql and execute the queries to answer the core business questions.
 
-4. Build the Interactive Dashboard (Power BI)
+3. Build the Interactive Dashboard (Power BI)
 
 Connect your SQL database to Power BI.
 
 Open customer_behavior_dashboard.pbix to explore or customize the interactive dashboard.
 
-5. Create the Project Report & Presentation
+4. Create the Project Report & Presentation
 
 Draft a concise project report summarizing your methodology, insights, and recommendations.
 
